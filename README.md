@@ -10,6 +10,16 @@ Live surface:
 
 - [genesys.kineticgain.com](https://genesys.kineticgain.com/)
 
+## Production status
+
+| Aspect | Status |
+|--------|--------|
+| Deploy | Static prerender → **https://genesys.kineticgain.com/** |
+| Hardening | `v1.0-prod` — CI + Pages workflow green on `main` at HEAD; v0.1-shipped operator-surface preserved |
+| Data posture | Synthetic Genesys journey and queue snapshots only; no tenant identifiers, customer recordings, or live PureCloud OAuth tokens in repo |
+| Governance language | Frames as readiness/evidence/posture per `feedback_compliance_public_language`; never "compliant" or "certified" |
+| Role in v2 strategy | **Phase 0 anchor #2** — enterprise workflow / CX flagship (alongside [`ibm-watsonx-governance-bridge`](https://github.com/mizcausevic-dev/ibm-watsonx-governance-bridge)) |
+
 ## Why this exists
 
 - Bot, IVR, and queue launches often split disclosure proof, consent chronology, and escalation routing across CX, legal, and release teams.
@@ -93,3 +103,7 @@ npx genesys-cx-board fixtures/genesys-cx-disclosures-clean.json --format summary
 ## Platform note
 
 This is an independent operator-surface demonstration for teams working with Genesys-style CX platforms. It is not an official vendor site, SDK, or tenant integration.
+
+## Part of the Kinetic Gain Suite
+
+Operator surface in the [Kinetic Gain Suite](https://suite.kineticgain.com/) — a portfolio of buyer-readable control planes spanning security posture, compliance evidence, data-platform governance, FinOps, and operator workflows. See the suite index for related surfaces. Apex: [kineticgain.com](https://kineticgain.com/).
