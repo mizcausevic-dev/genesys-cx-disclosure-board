@@ -1,0 +1,66 @@
+{
+  "programs": [
+    {
+      "id": "GCX-5001",
+      "journey": "Benefits service assistant",
+      "queue": "Member Services",
+      "platform": "Genesys Cloud CX",
+      "owner": "CX Governance",
+      "status": "ON_TRACK",
+      "workflowHealthy": true,
+      "daysToLaunch": 7,
+      "packet": "Disclosure and consent packet",
+      "excerpt": "All disclosure evidence is present and the queue handoff packet is complete.",
+      "nextAction": "Hold for standard release signoff."
+    },
+    {
+      "id": "GCX-5002",
+      "journey": "Loan-servicing assistant",
+      "queue": "Servicing Queue",
+      "platform": "Genesys Engage",
+      "owner": "Operations Readiness",
+      "status": "ON_TRACK",
+      "workflowHealthy": true,
+      "daysToLaunch": 6,
+      "packet": "Routing and fallback packet",
+      "excerpt": "Routing evidence is clean and the fallback chronology is complete.",
+      "nextAction": "Keep the packet ready for scheduled launch."
+    }
+  ],
+  "packets": [
+    {
+      "id": "PKT-900",
+      "programId": "GCX-5001",
+      "journey": "Benefits service assistant",
+      "queue": "Member Services",
+      "platform": "Genesys Cloud CX",
+      "owner": "CX Governance",
+      "domain": "BOT",
+      "kind": "Disclosure",
+      "severity": "low",
+      "status": "RESOLVED",
+      "scope": "Bot disclosure review",
+      "principal": "Voice notice packet",
+      "message": "Bot disclosure packet cleared review.",
+      "openedAt": "2026-05-20T10:00:00Z",
+      "dueAt": "2026-05-25T17:00:00Z"
+    },
+    {
+      "id": "PKT-901",
+      "programId": "GCX-5002",
+      "journey": "Loan-servicing assistant",
+      "queue": "Servicing Queue",
+      "platform": "Genesys Engage",
+      "owner": "Routing Operations",
+      "domain": "QUEUE",
+      "kind": "Routing",
+      "severity": "low",
+      "status": "RESOLVED",
+      "scope": "Fallback review",
+      "principal": "Fallback attestation",
+      "message": "Routing attestation packet cleared review.",
+      "openedAt": "2026-05-19T09:00:00Z",
+      "dueAt": "2026-05-24T17:00:00Z"
+    }
+  ]
+}
