@@ -86,8 +86,14 @@ Useful routes:
 
 CLI example:
 
+The package is not on npm. Clone the repository and run the CLI from the build:
+
 ```powershell
-npx genesys-cx-board fixtures/genesys-cx-disclosures-clean.json --format summary
+git clone https://github.com/mizcausevic-dev/genesys-cx-disclosure-board.git
+cd genesys-cx-disclosure-board
+npm ci
+npm run build
+node dist/cli.js fixtures/genesys-cx-disclosures-clean.json --format summary
 ```
 
 ## Release discipline
